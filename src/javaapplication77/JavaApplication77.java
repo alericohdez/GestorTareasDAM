@@ -14,7 +14,7 @@ public class JavaApplication77 {
             System.out.println("2. Listar tareas");
             System.out.println("3. Salir");
             System.out.print("Elige una opción: ");
-            
+
             opcion = scanner.nextInt();
             scanner.nextLine();
 
@@ -22,8 +22,6 @@ public class JavaApplication77 {
                 System.out.print("Introduce la descripción de la tarea: ");
                 String desc = scanner.nextLine();
                 gestor.añadirTarea(desc);
-            } else if (opcion == 2) {
-                gestor.mostrarTareas();
             }
         }
         scanner.close();

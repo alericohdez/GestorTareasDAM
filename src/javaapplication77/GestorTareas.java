@@ -3,6 +3,7 @@ package javaapplication77;
 import java.util.ArrayList;
 
 public class GestorTareas {
+
     private ArrayList<Tarea> listaTareas;
 
     public GestorTareas() {
